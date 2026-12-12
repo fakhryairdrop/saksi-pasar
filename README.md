@@ -10,7 +10,7 @@ source**, plus a data-confidence score that rates the evidence, not the token.
 
 **Live demo:** https://fakhryairdrop.github.io/saksi-pasar/
 **Repo:** https://github.com/fakhryairdrop/saksi-pasar
-**Demo video:** _(X post link added after posting)_
+**Demo video:** https://x.com/0xHumanID/status/2131670814927777839
 
 ![Agent brief with source tags](assets/screenshot-brief.png)
 ![Mobile view](assets/screenshot-mobile.png)
