@@ -8,8 +8,12 @@ steps and writes a structured brief — summary, positive signals, red flags, an
 explicit **not-verified** section — where **every claim is tagged with its data
 source**, plus a data-confidence score that rates the evidence, not the token.
 
-**Live demo:** _(GitHub Pages URL added at publish time)_
-**Demo video:** _(X post link added at publish time)_
+**Live demo:** https://fakhryairdrop.github.io/saksi-pasar/
+**Repo:** https://github.com/fakhryairdrop/saksi-pasar
+**Demo video:** _(X post link added after posting)_
+
+![Agent brief with source tags](assets/screenshot-brief.png)
+![Mobile view](assets/screenshot-mobile.png)
 
 ## How the agent works
 
