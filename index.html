@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saksi Pasar — Solana Token Research Agent</title>
+<meta name="description" content="An AI research agent for Solana tokens: visible investigation steps, a structured brief, every claim tagged with its data source.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="eye">◉</span> SAKSI&nbsp;PASAR <span class="brand-en">/ Market Witness</span></div>
+  <button id="lang" class="lang" type="button">EN</button>
+</header>
+<main>
+  <p id="tagline" class="tagline"></p>
+  <section class="ask">
+    <label id="q-label" for="q"></label>
+    <div class="row">
+      <input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="BONK · dogwifhat · DezXAZ8z…">
+      <button id="run" type="button"></button>
+    </div>
+    <div class="presets"><span id="try-label"></span>
+      <button type="button" data-preset="BONK">BONK</button>
+      <button type="button" data-preset="WIF">WIF</button>
+      <button type="button" data-preset="JUP">JUP</button>
+      <button type="button" data-preset="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC</button>
+    </div>
+    <p id="hint" class="hint"></p>
+    <p id="status" class="status" role="status"></p>
+  </section>
+
+  <section id="work" class="work hidden">
+    <div class="trace-card">
+      <h2 id="trace-title"></h2>
+      <ol id="trace" class="trace"></ol>
+    </div>
+    <article id="brief" class="brief hidden">
+      <div class="brief-head">
+        <img id="token-img" class="hidden" alt="">
+        <div>
+          <h2 id="token-name"></h2>
+          <p id="token-meta" class="meta"></p>
+          <p id="token-addr" class="addr"></p>
+        </div>
+        <span id="data-badge" class="badge"></span>
+      </div>
+      <div class="conf">
+        <div class="conf-label"><span id="conf-label"></span><strong id="conf-num"></strong></div>
+        <div class="conf-bar"><div id="conf-fill"></div></div>
+        <p id="conf-note" class="conf-note"></p>
+      </div>
+      <h3 id="h-summary"></h3><ul id="summary" class="claims"></ul>
+      <h3 id="h-positive" class="pos"></h3><ul id="positive" class="claims"></ul>
+      <h3 id="h-flags" class="neg"></h3><ul id="flags" class="claims"></ul>
+      <h3 id="h-unknown" class="unk"></h3><ul id="unknown" class="claims"></ul>
+      <button id="copy" type="button" class="copy"></button>
+    </article>
+  </section>
+
+  <section class="how">
+    <h2 id="how-title"></h2>
+    <ol id="how-list"></ol>
+    <p id="warn" class="warn"></p>
+    <p class="attr">Data: <a href="https://www.coingecko.com/en/api" rel="noopener">CoinGecko API</a> ·
+      <a href="https://www.geckoterminal.com" rel="noopener">GeckoTerminal</a> (CoinGecko onchain) · Solana RPC (read-only)</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
